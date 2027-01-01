@@ -12,13 +12,13 @@
 <meta name="twitter:url" content="https://hriduan-workspace.github.io/auralyn-ui/studio/">
 <meta property="og:type" content="website">
 <script>(function(){var t=null;try{t=new URLSearchParams(location.search).get('theme')||localStorage.getItem('auralyn-theme');}catch(e){}if(t!=='light'&&t!=='dark'){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';}document.documentElement.dataset.theme=t;})();</script>
-<link rel="stylesheet" href="../assets/site.css?v=4">
-<script src="../assets/site-config.js?v=4"></script>
+<link rel="stylesheet" href="../assets/site.css?v=5">
+<script src="../assets/site-config.js?v=5"></script>
 </head>
 <body>
 <header class="site"><div class="wrap header-in">
 <a class="logo" href=".././" aria-label="Auralyn home"><span class="logo-bars" aria-hidden="true"><i style="height:24px"></i><i style="height:22px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:11px"></i><i style="height:17px"></i><i style="height:24px"></i></span>Auralyn</a>
-<nav class="main" aria-label="Main"><a href=".././">Stories</a><a href="../voices/">Voices</a><a href="../studio/">Dubbing</a><a href="../studio/" aria-current="page">Narration</a><a href="../pricing/">Pricing</a></nav>
+<nav class="main" aria-label="Main"><a href=".././">Stories</a><a href="../voices/">Voices</a><a href="../dubbing/">Dubbing</a><a href="../narration/">Narration</a><a href="../pricing/">Pricing</a></nav>
 <div class="head-actions">
 <a class="icon-btn" href="../voices/" aria-label="Search voices"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></a>
 <a href="../studio/">Sign in</a>
@@ -26,21 +26,50 @@
 <a class="pill pill-outline" href="../studio/">Start a story <span aria-hidden="true">&#8594;</span></a>
 </div></div></header>
 <main class="wrap">
+
 <section class="block"><p class="eyebrow">Studio</p><h2 style="margin-top:16px">Begin a narration</h2><p class="lede">Write the passage. Pick a voice. Generation opens after owner approval of voice quality.</p>
+<figure class="banner"><img src="../assets/studio-theatre.webp" alt="Gold studio microphone inside a glowing gold ring before burgundy theatre curtains" width="2560" height="1600"><figcaption>The studio stage. One microphone. One consented voice at a time.</figcaption></figure>
 <div class="panel"><label for="script">Narration text</label><textarea id="script" placeholder="Write the words your story needs spoken."></textarea>
 <label for="voice">Voice</label><select id="voice"><option>Hriduan_EN (default)</option><option>Hriduan_BN</option><option>Hriduan_HN</option></select>
 <p class="note">Studio generation is not open yet. This page records the intended flow without inventing a live service.</p>
 <p class="note"><a class="pill pill-gold" href="../voices/">Listen to the cast first</a></p></div></section>
+<section class="block"><h2>How the studio will work</h2>
+<ol class="steps">
+<li><strong>Write or paste your passage.</strong> Bring only material you hold rights to.</li>
+<li><strong>Pick a cast voice.</strong> English, Bangla plus Hindi each have a named voice.</li>
+<li><strong>Mark the delivery.</strong> Note pace plus emphasis where the story needs care.</li>
+<li><strong>Generate plus review.</strong> Listen fully before release once generation opens.</li>
+</ol></section>
+<section class="block"><h2>Studio ground rules</h2>
+<ol class="steps">
+<li><strong>Owner agreement first.</strong> A voice enters Auralyn only after its owner agrees in clear terms to cloning plus the intended uses.</li>
+<li><strong>Scope stays written.</strong> The agreed languages plus uses are recorded with the voice so later work stays inside that scope.</li>
+<li><strong>Guests stay guests.</strong> Visitors may use the hosted studio when it opens. They never receive the underlying tools or files.</li>
+<li><strong>Withdrawal ends future use.</strong> The owner can withdraw consent. New generation in that voice then stops.</li>
+<li><strong>Rights stay with creators.</strong> Only material with clear rights gets processed. Auralyn claims no ownership over your stories.</li>
+</ol>
+</section>
+<section class="block"><h2>Quality standards in the studio</h2>
+<div class="grid3">
+<div class="panel"><h3>Owner ear approval</h3><p>No voice is presented as finished before the owner hears it plus approves it. Scores never overrule that judgement.</p></div>
+<div class="panel"><h3>Natural register</h3><p>Each voice is checked against a natural adult speaking register. Pitch is never pushed into an unnatural range to chase a number.</p></div>
+<div class="panel"><h3>Honest labelling</h3><p>Unfinished quality is labelled unfinished. Undecided pricing is labelled Not stated. Nothing here borrows proof it has not earned.</p></div>
+</div>
+</section>
+<section class="block"><h2>Honest status</h2><p class="lede">This panel states plainly what works today. It also states what stays pending.</p>
+<div class="grid2"><div class="panel status-ok"><h3>Works today</h3><ul><li>The studio flow preview is visible on this page.</li><li>Cast demos play from the voices page today.</li></ul></div>
+<div class="panel status-pending"><h3>Pending or Not stated</h3><ul><li>Generation is not open yet.</li><li>Accounts plus sign in are Not stated.</li><li>Pricing is Not stated.</li></ul></div></div></section>
+
 </main>
 <footer class="site"><div class="wrap">
 <div class="foot-grid">
 <a class="logo" href=".././"><span class="logo-bars" aria-hidden="true"><i style="height:24px"></i><i style="height:22px"></i><i style="height:17px"></i><i style="height:11px"></i><i style="height:11px"></i><i style="height:17px"></i><i style="height:24px"></i></span>Auralyn</a>
 <nav class="foot-links" aria-label="Footer">
-<a href="../voices/">Voices</a><a href="../studio/">Studio</a><a href="../pricing/">Pricing</a><a href="../about/">About</a><a href="../contact/">Contact</a>
-<a href="https://technogalaxy.tech/">TechnoGalaxy</a><a href="https://game-verse.live/">GameVerse</a>
+<a href="../voices/">Voices</a><a href="../dubbing/">Dubbing</a><a href="../narration/">Narration</a><a href="../studio/">Studio</a><a href="../pricing/">Pricing</a><a href="../about/">About</a><a href="../contact/">Contact</a>
 </nav></div>
+<nav class="network-row" aria-label="Connected websites"><span class="network-label">Connected websites</span><a href="https://technogalaxy.tech/">TechnoGalaxy</a><a href="https://game-verse.live/">GameVerse</a><a href="https://hriduan-workspace.github.io/omor-consortium/">Omor Consortium</a></nav>
 <p class="small">Auralyn is an independent voice service. Voice cloning runs only with the voice owner consent. Pricing is Not stated.</p>
 </div></footer>
-<script src="../assets/site.js?v=4"></script>
+<script src="../assets/site.js?v=5"></script>
 </body>
 </html>
