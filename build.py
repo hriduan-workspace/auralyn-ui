@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 BASE_URL = "https://hriduan-workspace.github.io/auralyn-ui"
-ASSET_VERSION = "4"
+ASSET_VERSION = "5"
 
 ROOT = Path(__file__).resolve().parent
 
