@@ -12,7 +12,8 @@ import re
 import sys
 from pathlib import Path
 
-BASE_URL = "https://rdxsiam717-bot.github.io/auralyn-ui"
+BASE_URL = "https://hriduan-workspace.github.io/auralyn-ui"
+ASSET_VERSION = "4"
 
 ROOT = Path(__file__).resolve().parent
 
@@ -61,6 +62,16 @@ def rewrite_page(html_path, base):
         if og:
             tag = '<meta name="twitter:url" content="' + absolute + '">\n'
             text = text[: og.end()] + tag + text[og.end():]
+
+    # Asset cache-busting version stays in step across every page.
+    text = re.sub(r"(assets/[^\"\s]+)\?v=\d+", r"\1?v=" + ASSET_VERSION, text)
+
+    # The 404 page is served at unknown depths, so its links are absolute.
+    # Rewrite any previous absolute base prefix on that page to the new base.
+    if html_path.name == "404.html":
+        text = re.sub(
+            r"https?://[^/\"\s]+/auralyn-ui(?=/|\")", base, text
+        )
 
     # Share links may carry a {url} placeholder. Fill it with this page.
     from urllib.parse import quote
